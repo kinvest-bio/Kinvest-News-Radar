@@ -1,6 +1,496 @@
 [
     {
         "category": "CF - Chứng khoán",
+        "title": "Chứng khoán Việt Nam đứng trước phép thử chưa từng có trong 20 năm",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903493.574628,
+        "link": "https://cafef.vn/chung-khoan-viet-nam-dung-truoc-phep-thu-chua-tung-co-trong-20-nam-18826122110235631.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Chứng khoán",
+        "title": "Một cổ phiếu Bluechips bị khối ngoại \"xả\" hơn 500 tỷ trong ngày VN-Index mất 25 điểm",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903492.574628,
+        "link": "https://cafef.vn/mot-co-phieu-bluechips-bi-khoi-ngoai-xa-hon-500-ty-trong-ngay-vn-index-mat-25-diem-188261221155233615.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Chứng khoán",
+        "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903491.574628,
+        "link": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Chứng khoán",
+        "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903490.574628,
+        "link": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
+        "sentiment": "TÍCH CỰC",
+        "color": "#10B981",
+        "bg_color": "rgba(16, 185, 129, 0.15)"
+    },
+    {
+        "category": "CF - Chứng khoán",
+        "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903489.574628,
+        "link": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
+        "sentiment": "TÍCH CỰC",
+        "color": "#10B981",
+        "bg_color": "rgba(16, 185, 129, 0.15)"
+    },
+    {
+        "category": "CF - Chứng khoán",
+        "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903488.574628,
+        "link": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Chứng khoán",
+        "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903487.574628,
+        "link": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Chứng khoán",
+        "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903486.574628,
+        "link": "https://cafef.vn/tu-doanh-ctck-am-tham-gom-hon-1000-ty-dong-tai-bo-doi-co-phieu-chi-trong-2-phien-188261221185406286.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Chứng khoán",
+        "title": "Nhà đầu tư bán tháo trên diện rộng, VN-Index mất gần 25 điểm phiên đầu tuần",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903485.574628,
+        "link": "https://cafef.vn/nha-dau-tu-ban-thao-tren-dien-rong-vn-index-mat-gan-25-diem-phien-dau-tuan-188261221185257686.chn",
+        "sentiment": "TIÊU CỰC",
+        "color": "#EF4444",
+        "bg_color": "rgba(239, 68, 68, 0.15)"
+    },
+    {
+        "category": "CF - Chứng khoán",
+        "title": "Thuế Quảng Trị công khai 134 doanh nghiệp nợ thuế hơn 2.065 tỷ đồng: Tập đoàn FLC và Sơn Hải Riverside chiếm hơn một nửa",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903484.574628,
+        "link": "https://cafef.vn/thue-quang-tri-cong-khai-134-doanh-nghiep-no-thue-hon-2065-ty-dong-tap-doan-flc-va-son-hai-riverside-chiem-hon-mot-nua-188261221144625734.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Bất động sản",
+        "title": "Hủy xây dựng sân vận động 73.000 chỗ ngồi lớn gấp 1,8 lần sân Mỹ Đình, vốn đầu tư dự kiến gần 12.000 tỷ đồng",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903483.574628,
+        "link": "https://cafef.vn/huy-xay-dung-san-van-dong-73000-cho-ngoi-lon-gap-18-lan-san-my-dinh-von-dau-tu-du-kien-gan-12000-ty-dong-188261221232230106.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Bất động sản",
+        "title": "TP.HCM sắp có tuyến đường trên cao dài gần 8 km, quy mô 10 làn xe, vốn đầu tư gần 7.000 tỷ đồng, kết nối cao tốc Bến Lức - Long Thành và Vành đai 4",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903482.574628,
+        "link": "https://cafef.vn/tphcm-sap-co-tuyen-duong-tren-cao-dai-gan-8-km-quy-mo-10-lan-xe-von-dau-tu-gan-7000-ty-dong-ket-noi-cao-toc-ben-luc-long-thanh-va-vanh-dai-4-188261221233543136.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Bất động sản",
+        "title": "Thành phố giàu nhất miền Bắc sắp có thêm khu đô thị gần 40ha do liên danh Flamingo làm chủ đầu tư, nằm sát đại dự án 4,2 tỷ USD của BRG và khu đô thị 385ha của tỷ phú Phạm Nhật Vượng",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903481.574628,
+        "link": "https://cafef.vn/thanh-pho-giau-nhat-mien-bac-sap-co-them-khu-do-thi-gan-40ha-do-lien-danh-flamingo-lam-chu-dau-tu-nam-sat-dai-du-an-42-ty-usd-cua-brg-va-khu-do-thi-385ha-cua-ty-phu-pham-nhat-vuong-188261221233104031.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Bất động sản",
+        "title": "Tỉnh vừa được Sun Group khởi công khu đô thị gần 6.700 tỷ đồng, sắp có thêm khu đô thị sinh thái, du lịch nghỉ dưỡng rộng hơn 1.700ha, quy mô dân số khoảng 20.000 người",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903480.574628,
+        "link": "https://cafef.vn/tinh-vua-duoc-sun-group-khoi-cong-khu-do-thi-gan-6700-ty-dong-sap-co-them-khu-do-thi-sinh-thai-du-lich-nghi-duong-rong-hon-1700ha-quy-mo-dan-so-khoang-20000-nguoi-18826122123302146.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Bất động sản",
+        "title": "Cục Quản lý đất đai: Ưu tiên tái định cư tại chỗ khi thu hồi đất xây khu đô thị",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903479.574628,
+        "link": "https://cafef.vn/cuc-quan-ly-dat-dai-uu-tien-tai-dinh-cu-tai-cho-khi-thu-hoi-dat-xay-khu-do-thi-188261221212401333.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Bất động sản",
+        "title": "Xã An Khánh xác định nhiệm vụ trọng tâm năm 2027",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903478.574628,
+        "link": "https://cafef.vn/xa-an-khanh-xac-dinh-nhiem-vu-trong-tam-nam-2027-188261221212253956.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Bất động sản",
+        "title": "522 người, 153 máy móc cùng đào hầm, xây cầu, đắp đường ở cao tốc 23.940 tỷ đồng nối Việt Nam với nước bạn",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903477.574628,
+        "link": "https://cafef.vn/522-nguoi-153-may-moc-cung-dao-ham-xay-cau-dap-duong-o-cao-toc-23940-ty-dong-noi-viet-nam-voi-nuoc-ban-188261221152957502.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Bất động sản",
+        "title": "Bịa tin gần 5.000 nhân viên Vingroup nghỉ việc, Hiền Nguyễn thua kiện và phải bồi thường 10.000 USD",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903476.574628,
+        "link": "https://cafef.vn/bia-tin-gan-5000-nhan-vien-vingroup-nghi-viec-hien-nguyen-thua-kien-va-phai-boi-thuong-10000-usd-188261221181258232.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Bất động sản",
+        "title": "Sau đối thoại, người dân Đặc khu Phú Quốc chủ động giao mặt bằng thi công dự án",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903475.574628,
+        "link": "https://cafef.vn/sau-doi-thoai-nguoi-dan-dac-khu-phu-quoc-chu-dong-giao-mat-bang-thi-cong-du-an-188261221181900301.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Bất động sản",
+        "title": "Hà Nội định hướng mặt cắt các trục Phạm Hùng, Cầu Giấy, Nguyễn Trãi lên đến 68 m",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903474.574628,
+        "link": "https://cafef.vn/ha-noi-dinh-huong-mat-cat-cac-truc-pham-hung-cau-giay-nguyen-trai-len-den-68-m-188261221182004934.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Doanh nghiệp",
+        "title": "Tòa án Mỹ tuyên Hiền Nguyễn thua kiện Vingroup, phải bồi thường 10.000 USD",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903473.574628,
+        "link": "https://cafef.vn/toa-an-my-tuyen-hien-nguyen-thua-kien-vingroup-phai-boi-thuong-10000-usd-188261221171423347.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Doanh nghiệp",
+        "title": "Doanh nghiệp ngành điện từng chào bán hơn 14.000 tỷ đồng cổ phần nhưng chỉ thu về 6,45 tỷ đồng, nay ra sao?",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903472.574628,
+        "link": "https://cafef.vn/doanh-nghiep-nganh-dien-tung-chao-ban-hon-14000-ty-dong-co-phan-nhung-chi-thu-ve-645-ty-dong-nay-ra-sao-188261222000107765.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Doanh nghiệp",
+        "title": "CEO sinh năm 2002 điều hành doanh nghiệp được cấp phép đầu tư nhà máy nhôm gần 1.000 tỷ đồng, công suất 144.000 tấn/năm",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903471.574628,
+        "link": "https://cafef.vn/ceo-sinh-nam-2002-dieu-hanh-doanh-nghiep-duoc-cap-phep-dau-tu-nha-may-nhom-gan-1000-ty-dong-cong-suat-144000-tan-nam-18826122200001198.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Doanh nghiệp",
+        "title": "Pomina lên tiếng về đơn yêu cầu mở thủ tục phá sản, khẳng định cả 3 nhà máy đang hoạt động",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903470.574628,
+        "link": "https://cafef.vn/pomina-len-tieng-ve-don-yeu-cau-mo-thu-tuc-pha-san-khang-dinh-ca-3-nha-may-dang-hoat-dong-188261222000222904.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Doanh nghiệp",
+        "title": "Doanh nghiệp Việt lắp đặt thành công cụm thiết bị nặng 187,5 tấn tại nhà máy lọc dầu 9 tỷ USD lớn nhất Việt Nam",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903469.574628,
+        "link": "https://cafef.vn/doanh-nghiep-viet-lap-dat-thanh-cong-cum-thiet-bi-nang-1875-tan-tai-nha-may-loc-dau-9-ty-usd-lon-nhat-viet-nam-188261221235903391.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Doanh nghiệp",
+        "title": "UPRIZE x Shopee chiến thắng Best Brand Ambassador tại WeYoung Awards 2026",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903468.574628,
+        "link": "https://cafef.vn/uprize-x-shopee-chien-thang-best-brand-ambassador-tai-weyoung-awards-2026-188261221210512767.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Doanh nghiệp",
+        "title": "Vietmap: 20 năm từ bản đồ số Việt Nam đến hệ sinh thái công nghệ giao thông thông minh",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903467.574628,
+        "link": "https://cafef.vn/vietmap-20-nam-tu-ban-do-so-viet-nam-den-he-sinh-thai-cong-nghe-giao-thong-thong-minh-188261221193455338.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Doanh nghiệp",
+        "title": "Chủ tịch Tập đoàn Vingroup, Hòa Phát, Techcombank, VPBank học trường đại học nào?",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903466.574628,
+        "link": "https://cafef.vn/chu-tich-tap-doan-vingroup-hoa-phat-techcombank-vpbank-hoc-truong-dai-hoc-nao-188261221161847097.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Doanh nghiệp",
+        "title": "Vinataba nộp ngân sách hơn 24.000 tỷ đồng, giữ vị thế dẫn đầu toàn ngành",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903465.574628,
+        "link": "https://cafef.vn/vinataba-nop-ngan-sach-hon-24000-ty-dong-giu-vi-the-dan-dau-toan-nganh-188261221161621335.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Doanh nghiệp",
+        "title": "Nhựa An Phát Xanh bị phạt do vi phạm trong lĩnh vực hải quan",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903464.574628,
+        "link": "https://cafef.vn/nhua-an-phat-xanh-bi-phat-do-vi-pham-trong-linh-vuc-hai-quan-188261221155856846.chn",
+        "sentiment": "TIÊU CỰC",
+        "color": "#EF4444",
+        "bg_color": "rgba(239, 68, 68, 0.15)"
+    },
+    {
+        "category": "CF - Ngân hàng",
+        "title": "Giá vàng miếng, vàng nhẫn trơn ngày 22/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903463.574628,
+        "link": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-22-12-tai-sjc-pnj-doji-bao-tin-minh-chau-va-bao-tin-manh-hai-188261221231219605.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Ngân hàng",
+        "title": "Loạt cổ phiếu ngân hàng vẫn tăng 20 - 90% từ đầu năm",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903462.574628,
+        "link": "https://cafef.vn/loat-co-phieu-ngan-hang-van-tang-20-90-tu-dau-nam-188261221230005704.chn",
+        "sentiment": "TÍCH CỰC",
+        "color": "#10B981",
+        "bg_color": "rgba(16, 185, 129, 0.15)"
+    },
+    {
+        "category": "CF - Ngân hàng",
+        "title": "VietinBank - Điểm tựa bình dị ở nơi còn nhiều gian khó",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903461.574628,
+        "link": "https://cafef.vn/vietinbank-diem-tua-binh-di-o-noi-con-nhieu-gian-kho-188261221223012852.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Ngân hàng",
+        "title": "MSB ra mắt dòng thẻ tín dụng dành riêng cho chủ hộ kinh doanh thế hệ mới",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903460.574628,
+        "link": "https://cafef.vn/msb-ra-mat-dong-the-tin-dung-danh-rieng-cho-chu-ho-kinh-doanh-the-he-moi-18826122117322879.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Ngân hàng",
+        "title": "Chiêu “rút” hơn 370 tỷ đồng từ ngân hàng của đường dây 201 hóa đơn khống ở Công ty Nghệ sĩ Quyền Linh",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903459.574628,
+        "link": "https://cafef.vn/chieu-rut-hon-370-ty-dong-tu-ngan-hang-cua-duong-day-201-hoa-don-khong-o-cong-ty-nghe-si-quyen-linh-188261221162418421.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Ngân hàng",
+        "title": "Ngày 21/12, gửi dưới 100 triệu đồng kỳ hạn 1 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903458.574628,
+        "link": "https://cafef.vn/ngay-21-12-gui-duoi-100-trieu-dong-ky-han-1-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261221170435451.chn",
+        "sentiment": "TÍCH CỰC",
+        "color": "#10B981",
+        "bg_color": "rgba(16, 185, 129, 0.15)"
+    },
+    {
+        "category": "CF - Ngân hàng",
+        "title": "Điều ít ai ngờ tới: Giá cổ phiếu Kienlongbank vượt BIDV, Techcombank, ACB, VPBank, đắt gần gấp rưỡi MB và gấp đôi SHB",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903457.574628,
+        "link": "https://cafef.vn/dieu-it-ai-ngo-toi-gia-co-phieu-kienlongbank-vuot-bidv-techcombank-acb-vpbank-dat-gan-gap-ruoi-mb-va-gap-doi-shb-188261221152646623.chn",
+        "sentiment": "TÍCH CỰC",
+        "color": "#10B981",
+        "bg_color": "rgba(16, 185, 129, 0.15)"
+    },
+    {
+        "category": "CF - Ngân hàng",
+        "title": "Lãi suất qua đêm giảm sâu về 1,5%, các ngân hàng vẫn phải trả lãi trên 8% để có vốn qua năm mới",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903456.574628,
+        "link": "https://cafef.vn/lai-suat-qua-dem-giam-sau-ve-15-cac-ngan-hang-van-phai-tra-lai-tren-8-de-co-von-qua-nam-moi-188261221105951309.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Ngân hàng",
+        "title": "Nâng cao chất lượng tín dụng từ xử lý và phòng ngừa nợ xấu",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903455.574628,
+        "link": "https://cafef.vn/nang-cao-chat-luong-tin-dung-tu-xu-ly-va-phong-ngua-no-xau-18826122108112298.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Vĩ mô",
+        "title": "Chỉ đạo mới của Thủ tướng liên quan đến các đề án về tiền lương, việc làm",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903454.574628,
+        "link": "https://cafef.vn/chi-dao-moi-cua-thu-tuong-lien-quan-den-cac-de-an-ve-tien-luong-viec-lam-188261221165558945.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Vĩ mô",
+        "title": "Cục Quản lý đất đai thông tin loạt chính sách mới của Luật Đất đai 2026",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903453.574628,
+        "link": "https://cafef.vn/cuc-quan-ly-dat-dai-thong-tin-loat-chinh-sach-moi-cua-luat-dat-dai-2026-188261221223441362.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Vĩ mô",
+        "title": "Bộ Công an công bố 7 thủ tục mới, người dùng flycam cần biết",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903452.574628,
+        "link": "https://cafef.vn/bo-cong-an-cong-bo-7-thu-tuc-moi-nguoi-dung-flycam-can-biet-188261221223531369.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Vĩ mô",
+        "title": "Thủ tướng nói về đàm phán thương mại Việt - Mỹ: Có những cuộc gọi lúc nửa đêm",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903451.574628,
+        "link": "https://cafef.vn/thu-tuong-noi-ve-qua-trinh-dam-phan-thue-quan-voi-my-188261221224746734.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Vĩ mô",
+        "title": "WB phê duyệt hai khoản vay mới hỗ trợ Việt Nam thúc đẩy tăng trưởng bền vững",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903450.574628,
+        "link": "https://cafef.vn/wb-phe-duyet-hai-khoan-vay-moi-ho-tro-viet-nam-thuc-day-tang-truong-ben-vung-188261221223841235.chn",
+        "sentiment": "TÍCH CỰC",
+        "color": "#10B981",
+        "bg_color": "rgba(16, 185, 129, 0.15)"
+    },
+    {
+        "category": "CF - Vĩ mô",
+        "title": "Nhà máy điện hạt nhân nổi duy nhất trên thế giới của Nga đủ sức cấp điện cho 100.000 dân, có bước tiến mới",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903449.574628,
+        "link": "https://cafef.vn/nha-may-dien-hat-nhan-noi-duy-nhat-tren-the-gioi-cua-nga-du-suc-cap-dien-cho-100000-dan-co-buoc-tien-moi-188261221212420476.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Vĩ mô",
+        "title": "Xóa nợ cho 2,5 triệu người nộp thuế: Hướng dẫn tra cứu mới nhất",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903448.574628,
+        "link": "https://cafef.vn/xoa-no-cho-25-trieu-nguoi-nop-thue-huong-dan-tra-cuu-moi-nhat-188261221212121338.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Vĩ mô",
+        "title": "Cận cảnh đường ven biển ở Gia Lai sắp đưa vào khai thác",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903447.574628,
+        "link": "https://cafef.vn/can-canh-duong-ven-bien-o-gia-lai-sap-dua-vao-khai-thac-188261221163729642.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Vĩ mô",
+        "title": "Phó Thủ tướng Thường trực Phạm Gia Túc: Tự chủ về năng lượng để nâng cao năng lực tự chủ của nền kinh tế",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903446.574628,
+        "link": "https://cafef.vn/pho-thu-tuong-thuong-truc-pham-gia-tuc-tu-chu-ve-nang-luong-de-nang-cao-nang-luc-tu-chu-cua-nen-kinh-te-188261221155822266.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Vĩ mô",
+        "title": "Quốc lộ 6 đoạn Ba La – Xuân Mai đạt hơn 32% khối lượng thi công",
+        "time": "Tue, 22 Dec 2026 01:38:13",
+        "timestamp": 1797903445.574628,
+        "link": "https://cafef.vn/quoc-lo-6-doan-ba-la-xuan-mai-dat-hon-32-khoi-luong-thi-cong-188261221133344089.chn",
+        "sentiment": "TRUNG LẬP",
+        "color": "#6B7280",
+        "bg_color": "rgba(107, 114, 128, 0.1)"
+    },
+    {
+        "category": "CF - Chứng khoán",
         "title": "Chứng khoán Đại Việt biến động vị trí Tổng Giám đốc và Kế toán trưởng",
         "time": "Mon, 21 Dec 2026 15:52:57",
         "timestamp": 1797868377.915754,
@@ -7508,495 +7998,5 @@
         "sentiment": "TÍCH CỰC",
         "color": "#10B981",
         "bg_color": "rgba(16, 185, 129, 0.15)"
-    },
-    {
-        "category": "CF - Chứng khoán",
-        "title": "Cuối năm sôi động, Pinetree tung Margin T+ lãi 0% cho nhà đầu tư",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257478.367284,
-        "link": "https://cafef.vn/cuoi-nam-soi-dong-pinetree-tung-margin-t-lai-0-cho-nha-dau-tu-188261214102244287.chn",
-        "sentiment": "TÍCH CỰC",
-        "color": "#10B981",
-        "bg_color": "rgba(16, 185, 129, 0.15)"
-    },
-    {
-        "category": "CF - Chứng khoán",
-        "title": "Tin cực vui: \"Đại gia\" bán lẻ phát miễn phí 100.000 nồi cơm điện và 1 triệu kg gạo trên cả nước",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257477.367284,
-        "link": "https://cafef.vn/tin-cuc-vui-dai-gia-ban-le-phat-mien-phi-100000-noi-com-dien-va-1-trieu-kg-gao-tren-ca-nuoc-188261214132727815.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Chứng khoán",
-        "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257476.367284,
-        "link": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Chứng khoán",
-        "title": "Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng giám đốc",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257475.367284,
-        "link": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Chứng khoán",
-        "title": "Cập nhật giá vàng bạc hôm nay 14/12 Phú Quý, BTMC, SJC, PNJ: Người mua đỉnh đầu tuần trước lỗ 7 triệu đồng",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257474.367284,
-        "link": "https://cafef.vn/cap-nhat-gia-vang-bac-hom-nay-14-12-phu-quy-btmc-sjc-pnj-nguoi-mua-dinh-dau-tuan-truoc-lo-7-trieu-dong-188261214104527176.chn",
-        "sentiment": "TIÊU CỰC",
-        "color": "#EF4444",
-        "bg_color": "rgba(239, 68, 68, 0.15)"
-    },
-    {
-        "category": "CF - Chứng khoán",
-        "title": "Vinhomes tăng vốn đầu tư dự án Hạ Long Xanh, dự kiến huy động 9.000 tỷ đồng trái phiếu",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257473.367284,
-        "link": "https://cafef.vn/vinhomes-tang-von-dau-tu-du-an-ha-long-xanh-du-kien-huy-dong-9000-ty-dong-trai-phieu-188261214100343108.chn",
-        "sentiment": "TÍCH CỰC",
-        "color": "#10B981",
-        "bg_color": "rgba(16, 185, 129, 0.15)"
-    },
-    {
-        "category": "CF - Chứng khoán",
-        "title": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257472.367284,
-        "link": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
-        "sentiment": "TIÊU CỰC",
-        "color": "#EF4444",
-        "bg_color": "rgba(239, 68, 68, 0.15)"
-    },
-    {
-        "category": "CF - Chứng khoán",
-        "title": "Tổng Bí thư, Chủ tịch nước nêu bốn định hướng tại Diễn đàn Công nghệ toàn cầu",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257471.367284,
-        "link": "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-neu-bon-dinh-huong-tai-dien-dan-cong-nghe-toan-cau-188261214101824171.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Bất động sản",
-        "title": "Hé lộ \"ông lớn\" quen mặt đứng sau dự án gần 30ha trên đỉnh Ô Quý Hồ: Sở hữu loạt dự án đô thị quy mô hàng trăm ha tại Hưng Yên, Nghệ An và TP.HCM",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257470.367284,
-        "link": "https://cafef.vn/he-lo-ong-lon-quen-mat-dung-sau-du-an-gan-30ha-tren-dinh-o-quy-ho-so-huu-loat-du-an-do-thi-quy-mo-hang-tram-ha-tai-hung-yen-nghe-an-va-tphcm-188261214123053585.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Bất động sản",
-        "title": "PGS.TS Trần Kim Chung: BĐS đang đứng trước bước ngoặt lịch sử...3 năm tới thị trường có bước đột phá thì cũng không có gì đáng ngạc nhiên!",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257469.367284,
-        "link": "https://cafef.vn/pgsts-tran-kim-chung-thi-truong-bds-dang-dung-truoc-buoc-ngoat-lich-su-du-bao-su-phat-trien-dot-pha-cua-trong-3-nam-toi-188261214103119173.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Bất động sản",
-        "title": "Khối mái thép nặng 10.300 tấn được các kỹ sư Nhật Bản nâng lên độ cao gần 25m: Công trình tại sân vận động 65.300 tỷ đồng, lớn gấp 1,2 lần Mỹ Đình lập kỷ lục lớn nhất thế giới ngay khi hoàn thành",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257468.367284,
-        "link": "https://cafef.vn/khoi-mai-thep-nang-10300-tan-duoc-cac-ky-su-nhat-ban-nang-len-do-cao-gan-25m-cong-trinh-tai-san-van-dong-65300-ty-dong-lon-gap-12-lan-my-dinh-lap-ky-luc-lon-nhat-the-gioi-ngay-khi-hoan-thanh-188261214105214062.chn",
-        "sentiment": "TÍCH CỰC",
-        "color": "#10B981",
-        "bg_color": "rgba(16, 185, 129, 0.15)"
-    },
-    {
-        "category": "CF - Bất động sản",
-        "title": "Sau 4 lần ế khách, gần 3.800 căn hộ ở Thủ Thiêm được đấu giá thành công hơn 18.300 tỷ đồng",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257467.367284,
-        "link": "https://cafef.vn/sau-4-lan-e-khach-gan-3800-can-ho-o-thu-thiem-duoc-dau-gia-thanh-cong-hon-18300-ty-dong-188261211142959291.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Bất động sản",
-        "title": "Vingroup, Sun Group, FPT nhập quốc đua làm công viên tại Hà Nội: Xuất hiện tổ hợp rộng 420 ha...có công viên từng là tuổi thơ của hàng triệu người",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257466.367284,
-        "link": "https://cafef.vn/vingroup-sun-group-fpt-nhap-quoc-dua-lam-cong-vien-tai-ha-noi-xuat-hien-to-hop-rong-420-haco-cong-vien-tung-la-tuoi-tho-cua-hang-trieu-nguoi-188261211142934251.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Bất động sản",
-        "title": "Khánh Hòa hướng tới trung tâm du lịch biển quốc tế, đón 33 triệu khách vào năm 2030",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257465.367284,
-        "link": "https://cafef.vn/khanh-hoa-huong-toi-trung-tam-du-lich-bien-quoc-te-don-33-trieu-khach-vao-nam-2030-188261214124009751.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Bất động sản",
-        "title": "Thuế đất bỏ hoang cận kề, đầu tư bất động sản năm 2027 chọn kênh nào?",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257464.367284,
-        "link": "https://cafef.vn/thue-dat-bo-hoang-can-ke-dau-tu-bat-dong-san-nam-2027-chon-kenh-nao-188261214124055124.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Bất động sản",
-        "title": "The Meridian Đà Nẵng: Trao chứng nhận đại lý F1 chính thức tòa M2",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257463.367284,
-        "link": "https://cafef.vn/the-meridian-da-nang-trao-chung-nhan-dai-ly-f1-chinh-thuc-toa-m2-188261214114303729.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Bất động sản",
-        "title": "Bắt tạm giam ông Trần Văn Phương, Bí thư đặc khu Cát Hải, nguyên Giám đốc Sở TN&MT Hải Phòng",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257462.367284,
-        "link": "https://cafef.vn/bat-tam-giam-ong-tran-van-phuong-bi-thu-dac-khu-cat-hai-nguyen-giam-doc-so-tnmt-hai-phong-18826121412295133.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Bất động sản",
-        "title": "Đà Nẵng gia hạn sử dụng đất dự án khu du lịch Đồi Đá Đen - Phú Ninh",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257461.367284,
-        "link": "https://cafef.vn/da-nang-gia-han-su-dung-dat-du-an-khu-du-lich-doi-da-den-phu-ninh-188261214124144026.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Doanh nghiệp",
-        "title": "Sau Masan, Tiki và Coolmate, \"cá mập\" Hàn Quốc muốn chi hơn 5.000 tỷ đồng thâu tóm tập đoàn logistics có 3 công ty tại Việt Nam",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257460.367284,
-        "link": "https://cafef.vn/sau-masan-tiki-va-coolmate-ca-map-han-quoc-muon-chi-hon-5000-ty-dong-thau-tom-tap-doan-logistics-co-3-cong-ty-tai-viet-nam-188261214133411915.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Doanh nghiệp",
-        "title": "Nhà máy điện tổng vốn đầu tư 43.000 tỷ đồng: Doanh thu tăng 25%, sản lượng lập kỷ lục nhưng vẫn lỗ dự kiến gần 600 tỷ đồng",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257459.367284,
-        "link": "https://cafef.vn/nha-may-dien-tong-von-dau-tu-43000-ty-dong-doanh-thu-tang-25-san-luong-lap-ky-luc-nhung-van-lo-du-kien-gan-600-ty-dong-18826121411264736.chn",
-        "sentiment": "TÍCH CỰC",
-        "color": "#10B981",
-        "bg_color": "rgba(16, 185, 129, 0.15)"
-    },
-    {
-        "category": "CF - Doanh nghiệp",
-        "title": "Tập đoàn của tỷ phú Nguyễn Thị Phương Thảo rút đề xuất dùng 64 ha đất vàng tại TP.HCM đổi lấy metro: Khu đất gần 59.000 tỷ đồng sẽ ra sao?",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257458.367284,
-        "link": "https://cafef.vn/tap-doan-cua-ty-phu-nguyen-thi-phuong-thao-rut-de-xuat-dung-64-ha-dat-vang-tai-tphcm-doi-lay-metro-khu-dat-gan-59000-ty-dong-se-ra-sao-18826121410121389.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Doanh nghiệp",
-        "title": "Doanh nghiệp đứng sau các dự án mang thương hiệu Trump tại Việt Nam",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257457.367284,
-        "link": "https://cafef.vn/doanh-nghiep-dung-sau-cac-du-an-mang-thuong-hieu-trump-tai-viet-nam-18826121413100808.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Doanh nghiệp",
-        "title": "Không cần chờ cuối ngày, rau củ, thịt cá tươi ngon vừa lên kệ đã giảm đến 40%",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257456.367284,
-        "link": "https://cafef.vn/khong-can-cho-cuoi-ngay-rau-cu-thit-ca-tuoi-ngon-vua-len-ke-da-giam-den-40-18826121411253179.chn",
-        "sentiment": "TIÊU CỰC",
-        "color": "#EF4444",
-        "bg_color": "rgba(239, 68, 68, 0.15)"
-    },
-    {
-        "category": "CF - Doanh nghiệp",
-        "title": "T&T Group cùng đối tác Hoa Kỳ phát triển nhà máy sản xuất biocarbon tại Việt Nam",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257455.367284,
-        "link": "https://cafef.vn/tt-cung-doi-tac-hoa-ky-phat-trien-nha-may-san-xuat-biocarbon-tai-viet-nam-188261214112513995.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Doanh nghiệp",
-        "title": "Mùa lễ hội 2026: Giải bài toán lợi nhuận và chuỗi cung ứng Horeca",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257454.367284,
-        "link": "https://cafef.vn/mua-le-hoi-2026-giai-bai-toan-loi-nhuan-va-chuoi-cung-ung-horeca-188261214110137159.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Doanh nghiệp",
-        "title": "Liên doanh dầu khí Việt - Nga sắp cán mốc hơn 3 tỷ USD doanh thu, muốn lấn sân điện gió ngoài khơi",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257453.367284,
-        "link": "https://cafef.vn/lien-doanh-dau-khi-viet-nga-sap-can-moc-hon-3-ty-usd-doanh-thu-muon-lan-san-dien-gio-ngoai-khoi-188261214095446371.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Doanh nghiệp",
-        "title": "Chấn động ĐNÁ: Quỹ đầu tư đứng sau Pizza4P’s và loạt startup sắp đóng cửa sau 13 năm hoạt động, lỗ lũy kế gần 9.000 tỷ đồng",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257452.367284,
-        "link": "https://cafef.vn/chan-dong-dna-quy-dau-tu-dung-sau-pizza4ps-va-loat-startup-sap-dong-cua-sau-13-nam-hoat-dong-lo-luy-ke-gan-9000-ty-dong-188261214082427056.chn",
-        "sentiment": "TIÊU CỰC",
-        "color": "#EF4444",
-        "bg_color": "rgba(239, 68, 68, 0.15)"
-    },
-    {
-        "category": "CF - Doanh nghiệp",
-        "title": "Công bố kết quả FChoice Awards 2026: Vinh danh những thành tựu đưa kinh tế Việt Nam tăng trưởng vượt bậc, ghi dấu ấn trên bản đồ kinh tế toàn cầu",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257451.367284,
-        "link": "https://cafef.vn/cong-bo-ket-qua-fchoice-awards-2026-vinh-danh-nhung-thanh-tuu-dua-kinh-te-viet-nam-tang-truong-vuot-bac-ghi-dau-an-tren-ban-do-kinh-te-toan-cau-188261214082532041.chn",
-        "sentiment": "TÍCH CỰC",
-        "color": "#10B981",
-        "bg_color": "rgba(16, 185, 129, 0.15)"
-    },
-    {
-        "category": "CF - Ngân hàng",
-        "title": "Màn lội ngược dòng nghẹt thở và \"mùa hội\" màu cờ sắc áo của giới banker",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257450.367284,
-        "link": "https://cafef.vn/man-loi-nguoc-dong-nghet-tho-va-mua-hoi-mau-co-sac-ao-cua-gioi-banker-188261214033104666.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Ngân hàng",
-        "title": "Giá vàng nhẫn trơn, vàng miếng sáng 14/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257449.367284,
-        "link": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-14-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-18826121320574401.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Ngân hàng",
-        "title": "Hơn 1.200 phòng chờ, phí ngoại tệ 0,9%: Thẻ ACB Privilege có gì mà cộng đồng review chú ý?",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257448.367284,
-        "link": "https://cafef.vn/hon-1200-phong-cho-phi-ngoai-te-09-the-acb-privilege-co-gi-ma-cong-dong-review-chu-y-188261214072134066.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Ngân hàng",
-        "title": "HDBank muốn tăng vốn điều lệ lên gần 75.000 tỷ đồng",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257447.367284,
-        "link": "https://cafef.vn/hdbank-muon-tang-von-dieu-le-len-gan-75000-ty-dong-188261214140526565.chn",
-        "sentiment": "TÍCH CỰC",
-        "color": "#10B981",
-        "bg_color": "rgba(16, 185, 129, 0.15)"
-    },
-    {
-        "category": "CF - Ngân hàng",
-        "title": "Thấy gì từ việc người dân tăng gửi tiết kiệm, bớt tiền trong tài khoản?",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257446.367284,
-        "link": "https://cafef.vn/thay-gi-tu-viec-nguoi-dan-tang-gui-tiet-kiem-bot-tien-trong-tai-khoan-188261214121028942.chn",
-        "sentiment": "TÍCH CỰC",
-        "color": "#10B981",
-        "bg_color": "rgba(16, 185, 129, 0.15)"
-    },
-    {
-        "category": "CF - Ngân hàng",
-        "title": "Công an sẽ điều tra khi phát hiện các giao dịch gửi mã QR và chuyển tiền như sau",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257445.367284,
-        "link": "https://cafef.vn/cong-an-se-dieu-tra-khi-phat-hien-cac-giao-dich-gui-ma-qr-va-chuyen-tien-nhu-sau-188261214094606141.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Ngân hàng",
-        "title": "CEO KienlongBank nói gì về mô hình Ngân hàng đầu tư và Quản lý gia sản cao cấp?",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257444.367284,
-        "link": "https://cafef.vn/ceo-kienlongbank-noi-gi-ve-mo-hinh-ngan-hang-dau-tu-va-quan-ly-gia-san-cao-cap-188261214075341267.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Ngân hàng",
-        "title": "Doanh nghiệp mong giảm lãi suất, tăng đơn hàng để thúc đẩy tăng trưởng",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257443.367284,
-        "link": "https://cafef.vn/doanh-nghiep-mong-giam-lai-suat-tang-don-hang-de-thuc-day-tang-truong-188261214073013901.chn",
-        "sentiment": "TÍCH CỰC",
-        "color": "#10B981",
-        "bg_color": "rgba(16, 185, 129, 0.15)"
-    },
-    {
-        "category": "CF - Ngân hàng",
-        "title": "VIB iDepo Pace: Tiết kiệm gửi góp từ 1 triệu đồng, lãi suất đến 8,5%/năm",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257442.367284,
-        "link": "https://cafef.vn/vib-idepo-pace-tiet-kiem-gui-gop-tu-1-trieu-dong-lai-suat-den-85-nam-188261213211023135.chn",
-        "sentiment": "TÍCH CỰC",
-        "color": "#10B981",
-        "bg_color": "rgba(16, 185, 129, 0.15)"
-    },
-    {
-        "category": "CF - Vĩ mô",
-        "title": "Bộ Xây dựng hé lộ loạt tuyến đường sắt kết nối với \"siêu sân bay\" đẳng cấp top 10 thế giới của Việt Nam: Tổng vốn hơn 630.000 tỷ đồng, tuyến do VinSpeed triển khai khác biệt nhất",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257441.367284,
-        "link": "https://cafef.vn/bo-xay-dung-he-lo-loat-tuyen-duong-sat-ket-noi-voi-sieu-san-bay-dang-cap-top-10-the-gioi-cua-viet-nam-tong-von-hon-630000-ty-dong-tuyen-do-vinspeed-trien-khai-khac-biet-nhat-1882612141105166.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Vĩ mô",
-        "title": "TP.HCM muốn GRDP trên 10% bền vững, vốn đầu tư toàn xã hội phải chiếm 40%",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257440.367284,
-        "link": "https://cafef.vn/tphcm-muon-grdp-tren-10-ben-vung-von-dau-tu-toan-xa-hoi-phai-chiem-40-188261214073241966.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Vĩ mô",
-        "title": "Nút giao hơn 2.384 tỷ đồng ở Hà Nội mới đạt gần 40%, phải lùi tiến độ",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257439.367284,
-        "link": "https://cafef.vn/nut-giao-hon-2384-ty-dong-o-ha-noi-moi-dat-gan-40-phai-lui-tien-do-188261214072644943.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Vĩ mô",
-        "title": "Đề xuất đầu tư hơn 220 tỷ đồng làm đường nối đê Tiên Tân với trung tâm Đan Phượng",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257438.367284,
-        "link": "https://cafef.vn/de-xuat-dau-tu-hon-220-ty-dong-lam-duong-noi-de-tien-tan-voi-trung-tam-dan-phuong-188261214133937238.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Vĩ mô",
-        "title": "Sau gần 4 tháng khởi công, Việt Nam bắt đầu đào hầm xuyên núi dài 2.750m, thuộc công trình quy mô 43.700 tỷ đồng",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257437.367284,
-        "link": "https://cafef.vn/sau-gan-4-thang-khoi-cong-viet-nam-bat-dau-dao-ham-xuyen-nui-dai-2750m-thuoc-cong-trinh-quy-mo-43700-ty-dong-188261214104132316.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Vĩ mô",
-        "title": "Hàng nghìn hecta đất sản xuất và sinh kế đứng trước bước ngoặt lớn: Ai ở lại, ai phải chuyển đổi?",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257436.367284,
-        "link": "https://cafef.vn/hang-nghin-hecta-dat-san-xuat-va-sinh-ke-dung-truoc-buoc-ngoat-lon-ai-o-lai-ai-phai-chuyen-doi-188261214093808177.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Vĩ mô",
-        "title": "Nút giao Vành đai 3,5 - Đại lộ Thăng Long lùi tiến độ đến năm 2027",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257435.367284,
-        "link": "https://cafef.vn/nut-giao-vanh-dai-35-dai-lo-thang-long-lui-tien-do-den-nam-2027-188261214095001877.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Vĩ mô",
-        "title": "14 cụm công nghiệp ở Bắc Ninh lấp đầy 100%, thiếu đất làm hệ thống xử lý nước thải",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257434.367284,
-        "link": "https://cafef.vn/14-cum-cong-nghiep-o-bac-ninh-lap-day-100-thieu-dat-lam-he-thong-xu-ly-nuoc-thai-188261214090129627.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Vĩ mô",
-        "title": "Hai thủ tục đăng ký thuế được đơn giản hoá",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257433.367284,
-        "link": "https://cafef.vn/hai-thu-tuc-dang-ky-thue-duoc-don-gian-hoa-188261214074438179.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Vĩ mô",
-        "title": "Việt Nam được vinh danh là “Điểm đến Di sản hàng đầu thế giới” năm 2026",
-        "time": "Mon, 14 Dec 2026 14:11:20",
-        "timestamp": 1797257432.367284,
-        "link": "https://cafef.vn/viet-nam-duoc-vinh-danh-la-diem-den-di-san-hang-dau-the-gioi-nam-2026-188261214073920084.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
-    },
-    {
-        "category": "CF - Chứng khoán",
-        "title": "Một nguồn năng lượng thiết yếu dự kiến tăng sản lượng tới 80% trong năm 2027, MBS hé lộ 3 doanh nghiệp hưởng lợi",
-        "time": "Mon, 14 Dec 2026 00:40:41",
-        "timestamp": 1797208841.363852,
-        "link": "https://cafef.vn/mot-nguon-nang-luong-thiet-yeu-du-kien-tang-san-luong-toi-80-trong-nam-2027-mbs-he-lo-3-doanh-nghiep-huong-loi-18826121322321434.chn",
-        "sentiment": "TÍCH CỰC",
-        "color": "#10B981",
-        "bg_color": "rgba(16, 185, 129, 0.15)"
-    },
-    {
-        "category": "CF - Chứng khoán",
-        "title": "Cơ hội \"tái định giá\" xuất hiện, CTCK dự báo VN-Index có thể lên 1.900 điểm năm 2027",
-        "time": "Mon, 14 Dec 2026 00:40:41",
-        "timestamp": 1797208840.363852,
-        "link": "https://cafef.vn/co-hoi-tai-dinh-gia-xuat-hien-ctck-du-bao-vn-index-co-the-len-1900-diem-nam-2027-188261213223313933.chn",
-        "sentiment": "TRUNG LẬP",
-        "color": "#6B7280",
-        "bg_color": "rgba(107, 114, 128, 0.1)"
     }
 ]
